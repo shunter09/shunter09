@@ -1,27 +1,28 @@
-<h1 align="center">Hi 👋, I'm Sumirah</h1>
-<h3 align="center">Fullstack Developer + Student</h3>
+<h1 align="center">Hi, I'm Sumirah Hunter 👋</h1>
+<p align="center"><em>Fullstack Developer \+ Student</em></p>
 
-<main align="center">
+<p align="center">🌐 <a href="https://portfolio-hunters-c163.vercel.app/">website</a>&nbsp;&nbsp;·&nbsp;&nbsp;✉️ <a href="mailto:sumirahhunter@gmail.com">email</a></p>
 
-- 🔭 I’m currently working on [AvenueSeekers](https://avenue-seekers.vercel.app/)
+<p align="center"><sub>📍 Chattanooga, TN</sub></p>
 
-- 👨‍💻 All of my projects are available at [https://portfolio-hunters-c163.vercel.app/](https://portfolio-hunters-c163.vercel.app/)
+## About
 
-- 💬 Ask me about **anything**
+I've been exploring and learning CS/Programming for 6 years. I started with Game Development; then I explored other fields such as Cybersecurity, Electronics, Robotics, Web-Development, and now I specialize in Full-Stack Development.
 
-- 📫 How to reach me **sumirahhunter@gmail.com**
+## Stack
 
-- 📄 Know about my experiences [https://portfolio-hunters-c163.vercel.app/Sumirah%20Hunter.pdf](https://portfolio-hunters-c163.vercel.app/Sumirah%20Hunter.pdf)
+![typescript](https://devbio.me/api/tools/badges/typescript.svg) ![react](https://devbio.me/api/tools/badges/react.svg) ![nextjs](https://devbio.me/api/tools/badges/nextjs.svg) ![nodedotjs](https://devbio.me/api/tools/badges/nodedotjs.svg) ![postgresql](https://devbio.me/api/tools/badges/postgresql.svg) ![javascript](https://devbio.me/api/tools/badges/javascript.svg) ![vercel](https://devbio.me/api/tools/badges/vercel.svg) ![git](https://devbio.me/api/tools/badges/git.svg) ![github](https://devbio.me/api/tools/badges/github.svg) ![tailwindcss](https://devbio.me/api/tools/badges/tailwindcss.svg) ![docker](https://devbio.me/api/tools/badges/docker.svg) ![stripe](https://devbio.me/api/tools/badges/stripe.svg)
 
-- ⚡ Fun fact **I'm open to collaborating or helping with anything, just reach out.**
-</main>
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="linkedin.com/in/sumirah-hunter-0498b2446" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sumirah hunter" height="30" width="40" /></a>
-</p>
+## Now
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://github.com/puppeteer/puppeteer" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg" alt="puppeteer" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+- Building AvenueSeekers
+- Working on Rocking Resources
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=shunter09&show_icons=true&locale=en&layout=compact" alt="shunter09" /></p>
+## Projects
 
+- **[AvenueSeekers](https://avenue-seekers.vercel.app/)** — Job and Volunteer aggregrated board website\.
+- **[Rocking Resources](https://rocking-resources-4qivqto5e-hunters-c163.vercel.app/)** — A punk themed website of all the resources I've collected, and some music I like\.
+
+## Stats
+
+<p align="center"><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shunter09&layout=compact&theme=tokyonight&hide_border=true" alt="" /></p>
