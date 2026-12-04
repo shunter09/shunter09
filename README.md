@@ -23,6 +23,7 @@ I've been exploring and learning CS/Programming for 6 years. I started with Game
 - **[AvenueSeekers](https://avenue-seekers.vercel.app/)** — Job and Volunteer aggregrated board website\.
 - **[Rocking Resources](https://rocking-resources-4qivqto5e-hunters-c163.vercel.app/)** — A punk themed website of all the resources I've collected, and some music I like\.
 
-<p align="center"><img height="160" src="https://github-readme-stats.vercel.app/api?username=shunter09&show_icons=true&theme=tokyonight&hide_border=true" alt="" />
+## Stats
 
-<p align="center"><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shunter09&layout=compact&theme=tokyonight&hide_border=true" alt="" /></p>
+<p align="center"><img height="160" src="https://github-readme-stats.vercel.app/api?username=shunter09&show_icons=true&theme=tokyonight&hide_border=true" alt="" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shunter09&layout=compact&theme=tokyonight&hide_border=true" alt="" /></p>
