@@ -26,4 +26,5 @@ I've been exploring and learning CS/Programming for 6 years. I started with Game
 ## Stats
 
 <p align="center"><img height="160" src="https://github-readme-stats.vercel.app/api?username=shunter09&show_icons=true&theme=tokyonight&hide_border=true" alt="" />
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=shunter09&theme=tokyonight&hide_border=true" alt="" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shunter09&layout=compact&theme=tokyonight&hide_border=true" alt="" /></p>
